@@ -1,0 +1,12 @@
+langchain
+langchain-classic
+langchain-community
+langchain-
+python-dotenv
+pydantic
+httpx
+wikipedia
+ddgs
+streamlit
+python-pptx
+python-docx
