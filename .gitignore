@@ -1,0 +1,17 @@
+# Secrets: never publish these
+.env
+.streamlit/secrets.toml
+
+# Environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Generated at runtime / personal data
+generated/
+projects.json
+research_output.txt
+
+# Old backups
+*_backup.py
