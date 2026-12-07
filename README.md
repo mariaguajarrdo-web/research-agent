@@ -4,7 +4,7 @@ An AI research assistant that answers with **real, named academic sources** (aut
 
 Built with Python, LangChain, Google Gemini and Streamlit.
 
-<!-- Add a screenshot or GIF here: ![Demo](docs/demo.gif) -->
+![Research Agent screenshot](docs/demo.jpg)
 
 ## What it does
 
